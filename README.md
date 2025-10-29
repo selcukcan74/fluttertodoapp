@@ -18,6 +18,9 @@
 ### Ana Ekran
 ![Home Screen](assets/images/home_screen.png)
 
+### Ana Ekran
+![Home Screen - Dark Mode](assets/images/home_screen2.png)
+
 ### Görev Detay Sayfası
 ![Task Detail](assets/images/task_detail.png)
 
